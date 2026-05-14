@@ -36,8 +36,8 @@ BERT shows a different profile: peak occurs **earlier in the backward pass** (no
 | ResNet-152 | +3.9%  | +4.8%  | +8.2%  | +6.7%  |
 | BERT       | +2.2%  | +1.0%  | +2.5%  | +2.7%  |
 
-![Latency ResNet-152](figures/latency/latency_resnet152.png)
-![Latency BERT](figures/latency/latency_bert.png)
+![Latency ResNet-152](figures/latency_bar_charts/latency_resnet152.png)
+![Latency BERT](figures/latency_bar_charts/latency_bert.png)
 
 ---
 
